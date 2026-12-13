@@ -2,37 +2,56 @@
 
 ### ☁️ Azure Cloud & DevOps Engineer | Terraform | CI/CD
 
-🚀 Welcome to my GitHub Profile!
+<p align="center">
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
 
-I specialize in building secure, scalable, and automated cloud infrastructure.
+---
 
-## 🛠️ Technical Skills
+## 🚀 About Me
 
-- Microsoft Azure
-- Terraform (Infrastructure as Code)
-- Azure DevOps
-- Git & GitHub
-- Docker & Kubernetes
-- CI/CD Automation
-- Azure Networking & Security
+I am passionate about Cloud Infrastructure, DevOps Automation, and Infrastructure as Code.
 
-## 🚀 Featured Projects
+- ☁️ Microsoft Azure Cloud
+- 🏗️ Terraform Infrastructure as Code
+- 🔄 Azure DevOps CI/CD Pipelines
+- 🔐 Azure Networking & Security
+- 🐳 Docker & Kubernetes
 
-- Azure Private Endpoint Architecture
-- Terraform Azure Infrastructure
-- Azure Virtual Network
-- Azure DevOps CI/CD Pipeline
-- Azure Windows & Linux VM Deployment
+## 🛠️ Tech Stack
 
-## 📚 Currently Learning
+| Category | Technologies |
+|---|---|
+| Cloud | Microsoft Azure |
+| IaC | Terraform |
+| CI/CD | Azure DevOps, GitHub Actions |
+| Containers | Docker, Kubernetes |
+| Version Control | Git, GitHub |
+| Networking | VNet, Subnets, Private Endpoints, DNS |
 
-- Advanced Terraform
-- Kubernetes
-- DevSecOps
-- Cloud Automation
+## 📂 Featured Projects
 
-## 🎯 Career Objective
+- 🔹 Azure Private Endpoint Architecture
+- 🔹 Terraform Azure Infrastructure
+- 🔹 Azure Virtual Network & Private DNS
+- 🔹 Azure DevOps CI/CD Pipeline
+- 🔹 Azure Windows & Linux VM Deployment
 
-Building reliable, secure, and scalable cloud solutions through automation.
+## 🎯 My Goal
+
+Building secure, scalable, and automated cloud infrastructure.
+
+## 📫 Connect With Me
+
+- GitHub: [AMIT729848](https://github.com/AMIT729848)
+
+---
 
 ⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Building | Keep Automating** 🚀
