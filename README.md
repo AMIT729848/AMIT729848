@@ -21,7 +21,7 @@ I am passionate about Cloud Infrastructure, DevOps Automation, and Infrastructur
 - 🏗️ Terraform Infrastructure as Code
 - 🔄 Azure DevOps CI/CD Pipelines
 - 🔐 Azure Networking & Security
-- 🐳 Docker & Kubernetes
+- 🐳 Docker 
 
 ## 🛠️ Tech Stack
 
